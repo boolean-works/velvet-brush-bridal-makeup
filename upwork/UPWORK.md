@@ -21,7 +21,7 @@ Bridal makeup booking site: Instagram-style looks gallery, a calendar showing wh
 
 ## Links
 - Live: https://velvet-brush-bridal-makeup.vercel.app
-- Code: https://github.com/itsanubhav009/velvet-brush-bridal-makeup
+- Code: https://github.com/boolean-works/velvet-brush-bridal-makeup
 
 ## Images (1600×1200, upload in this order)
 1. 01-cover.png: overview
